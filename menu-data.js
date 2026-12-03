@@ -1019,7 +1019,12 @@ const MENU_DATA = {
                 "ja": "アジフライ3枚・キャベツ・とんかつソース・タルタルソース — ご飯・味噌汁・漬物",
                 "ko": "전갱이 튀김 3, 양배추, 돈카츠 소스, 타르타르 소스 — 밥, 미소국, 절임"
               },
-              "photo": "img/a1-1795124800511.jpg"
+              "photo": "img/a1-1795124800511.jpg",
+              "allergens": [
+                "gluten",
+                "soy",
+                "fish"
+              ]
             },
             {
               "id": "f1",
@@ -1094,7 +1099,12 @@ const MENU_DATA = {
                 "ja": "アジフライ（1枚）",
                 "ko": "아지후라이 (1개)"
               },
-              "price": 6
+              "price": 6,
+              "allergens": [
+                "gluten",
+                "soy",
+                "fish"
+              ]
             }
           ]
         },
