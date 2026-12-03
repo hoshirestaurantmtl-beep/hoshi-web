@@ -187,7 +187,13 @@ const MENU_DATA = {
                 "ko": "방울양배추"
               },
               "price": 6.5,
-              "photo": "img/x20-1794943292108.jpg"
+              "photo": "img/x20-1794943292108.jpg",
+              "allergens": [
+                "soy",
+                "dairy"
+              ],
+              "vegetarian": true,
+              "glutenFree": true
             }
           ],
           "alwaysAvailable": true,
@@ -1264,7 +1270,10 @@ const MENU_DATA = {
               "staffNote": {
                 "fr": "N’est plus offerte gratuitement : 5,50 $ (portions congelées, réchauffées au micro-ondes).",
                 "en": "No longer free: $5.50 (frozen portions, microwaved to order)."
-              }
+              },
+              "allergens": [
+                "dairy"
+              ]
             },
             {
               "id": "x1",
