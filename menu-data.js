@@ -1579,30 +1579,6 @@ const MENU_DATA = {
               "photo": "img/n4-1788307165982.jpg"
             },
             {
-              "id": "n11",
-              "name": {
-                "fr": "Hitachino Nest Ale Dai Dai",
-                "en": "Hitachino Nest Dai Dai Ale"
-              },
-              "price": 13,
-              "alcohol": true,
-              "allergens": [
-                "gluten"
-              ]
-            },
-            {
-              "id": "n12",
-              "name": {
-                "fr": "Hitachino Nest Saison du Japon",
-                "en": "Hitachino Nest Season of Japon"
-              },
-              "price": 13,
-              "alcohol": true,
-              "allergens": [
-                "gluten"
-              ]
-            },
-            {
               "id": "v12",
               "name": {
                 "fr": "Bière Sapporo 500 ml",
@@ -1628,6 +1604,30 @@ const MENU_DATA = {
               "price": 9,
               "alcohol": true,
               "photo": "img/v13-1788307476531.jpg",
+              "allergens": [
+                "gluten"
+              ]
+            },
+            {
+              "id": "n11",
+              "name": {
+                "fr": "Hitachino Nest Ale Dai Dai",
+                "en": "Hitachino Nest Dai Dai Ale"
+              },
+              "price": 13,
+              "alcohol": true,
+              "allergens": [
+                "gluten"
+              ]
+            },
+            {
+              "id": "n12",
+              "name": {
+                "fr": "Hitachino Nest Saison du Japon",
+                "en": "Hitachino Nest Season of Japon"
+              },
+              "price": 13,
+              "alcohol": true,
               "allergens": [
                 "gluten"
               ]
