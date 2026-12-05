@@ -1687,8 +1687,7 @@ const MENU_DATA = {
                 "eggs"
               ],
               "vegetarian": true,
-              "glutenFree": true,
-              "soldout": true
+              "glutenFree": true
             },
             {
               "id": "n7",
