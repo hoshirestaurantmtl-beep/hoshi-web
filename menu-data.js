@@ -1543,48 +1543,6 @@ const MENU_DATA = {
               "photo": "img/v10-1788307186530.jpg"
             },
             {
-              "id": "v11",
-              "name": {
-                "fr": "Saké Shichiken Junmai Ginjo 300 ml",
-                "en": "Shichiken Junmai Ginjo sake 300 ml",
-                "ja": "七賢 純米吟醸 300ml",
-                "ko": "시치켄 준마이긴조 사케 300ml"
-              },
-              "price": 34,
-              "photo": "img/v11-1788303226720.jpg",
-              "alcohol": true
-            },
-            {
-              "id": "v12",
-              "name": {
-                "fr": "Bière Sapporo 500 ml",
-                "en": "Sapporo beer 500 ml",
-                "ja": "サッポロビール 500ml",
-                "ko": "삿포로 맥주 500ml"
-              },
-              "price": 9,
-              "alcohol": true,
-              "photo": "img/v12-1788307470467.jpg",
-              "allergens": [
-                "gluten"
-              ]
-            },
-            {
-              "id": "v13",
-              "name": {
-                "fr": "Bière Blanche de Chambly 473 ml",
-                "en": "Blanche de Chambly beer 473 ml",
-                "ja": "ブランシュ・ド・シャンブリー 473ml",
-                "ko": "블랑슈 드 샹블리 맥주 473ml"
-              },
-              "price": 9,
-              "alcohol": true,
-              "photo": "img/v13-1788307476531.jpg",
-              "allergens": [
-                "gluten"
-              ]
-            },
-            {
               "id": "n2",
               "name": {
                 "fr": "Suntory Highball",
@@ -1619,6 +1577,76 @@ const MENU_DATA = {
               "price": 14.5,
               "alcohol": true,
               "photo": "img/n4-1788307165982.jpg"
+            },
+            {
+              "id": "n11",
+              "name": {
+                "fr": "Hitachino Nest Ale Dai Dai",
+                "en": "Hitachino Nest Dai Dai Ale"
+              },
+              "price": 13,
+              "alcohol": true
+            },
+            {
+              "id": "v11",
+              "name": {
+                "fr": "Saké Shichiken Junmai Ginjo 300 ml",
+                "en": "Shichiken Junmai Ginjo sake 300 ml",
+                "ja": "七賢 純米吟醸 300ml",
+                "ko": "시치켄 준마이긴조 사케 300ml"
+              },
+              "price": 34,
+              "photo": "img/v11-1788303226720.jpg",
+              "alcohol": true,
+              "preparing": true
+            },
+            {
+              "id": "v12",
+              "name": {
+                "fr": "Bière Sapporo 500 ml",
+                "en": "Sapporo beer 500 ml",
+                "ja": "サッポロビール 500ml",
+                "ko": "삿포로 맥주 500ml"
+              },
+              "price": 9,
+              "alcohol": true,
+              "photo": "img/v12-1788307470467.jpg",
+              "allergens": [
+                "gluten"
+              ]
+            },
+            {
+              "id": "v13",
+              "name": {
+                "fr": "Bière Blanche de Chambly 473 ml",
+                "en": "Blanche de Chambly beer 473 ml",
+                "ja": "ブランシュ・ド・シャンブリー 473ml",
+                "ko": "블랑슈 드 샹블리 맥주 473ml"
+              },
+              "price": 9,
+              "alcohol": true,
+              "photo": "img/v13-1788307476531.jpg",
+              "allergens": [
+                "gluten"
+              ]
+            },
+            {
+              "id": "n10",
+              "name": {
+                "fr": "Kubota Senjyu",
+                "en": "Kubota Senjyu"
+              },
+              "price": 32,
+              "alcohol": true
+            },
+            {
+              "id": "n12",
+              "name": {
+                "fr": "Hitachino Nest Saison du Japon",
+                "en": "Hitachino Nest Season of Japon"
+              },
+              "price": 13,
+              "alcohol": true
             }
           ]
         },
