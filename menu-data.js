@@ -1588,6 +1588,15 @@ const MENU_DATA = {
               "alcohol": true
             },
             {
+              "id": "n12",
+              "name": {
+                "fr": "Hitachino Nest Saison du Japon",
+                "en": "Hitachino Nest Season of Japon"
+              },
+              "price": 13,
+              "alcohol": true
+            },
+            {
               "id": "v11",
               "name": {
                 "fr": "Saké Shichiken Junmai Ginjo 300 ml",
@@ -1637,15 +1646,6 @@ const MENU_DATA = {
                 "en": "Kubota Senjyu"
               },
               "price": 32,
-              "alcohol": true
-            },
-            {
-              "id": "n12",
-              "name": {
-                "fr": "Hitachino Nest Saison du Japon",
-                "en": "Hitachino Nest Season of Japon"
-              },
-              "price": 13,
               "alcohol": true
             }
           ]
