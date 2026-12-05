@@ -1585,7 +1585,10 @@ const MENU_DATA = {
                 "en": "Hitachino Nest Dai Dai Ale"
               },
               "price": 13,
-              "alcohol": true
+              "alcohol": true,
+              "allergens": [
+                "gluten"
+              ]
             },
             {
               "id": "n12",
@@ -1594,20 +1597,10 @@ const MENU_DATA = {
                 "en": "Hitachino Nest Season of Japon"
               },
               "price": 13,
-              "alcohol": true
-            },
-            {
-              "id": "v11",
-              "name": {
-                "fr": "Saké Shichiken Junmai Ginjo 300 ml",
-                "en": "Shichiken Junmai Ginjo sake 300 ml",
-                "ja": "七賢 純米吟醸 300ml",
-                "ko": "시치켄 준마이긴조 사케 300ml"
-              },
-              "price": 34,
-              "photo": "img/v11-1788303226720.jpg",
               "alcohol": true,
-              "preparing": true
+              "allergens": [
+                "gluten"
+              ]
             },
             {
               "id": "v12",
@@ -1647,6 +1640,19 @@ const MENU_DATA = {
               },
               "price": 32,
               "alcohol": true
+            },
+            {
+              "id": "v11",
+              "name": {
+                "fr": "Saké Shichiken Junmai Ginjo 300 ml",
+                "en": "Shichiken Junmai Ginjo sake 300 ml",
+                "ja": "七賢 純米吟醸 300ml",
+                "ko": "시치켄 준마이긴조 사케 300ml"
+              },
+              "price": 34,
+              "photo": "img/v11-1788303226720.jpg",
+              "alcohol": true,
+              "soldout": true
             }
           ]
         },
