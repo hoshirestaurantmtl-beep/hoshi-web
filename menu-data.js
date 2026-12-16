@@ -65,7 +65,8 @@ const MENU_DATA = {
               ],
               "vegetarian": true,
               "glutenFree": true,
-              "vegan": true
+              "vegan": true,
+              "soldout": true
             },
             {
               "id": "e5",
