@@ -1759,9 +1759,9 @@ const MENU_DATA = {
   "settings": {
     "takeout": true,
     "notice": {
-      "on": false,
-      "fr": "📢Avis à notre clientèle📢\n\nEn raison d’un problème de disjoncteur, nous serons temporairement fermés pendant deux jours à compter du samedi 28 novembre. \n\nNous rouvrirons dès que les travaux seront terminés. Merci de votre compréhension! \n\nL’équipe Hoshi",
-      "en": "📢Notice to our customers📢\n\nDue to a circuit breaker issue, we will be temporarily closed for two days, starting Saturday, November 28.\n\nWe will reopen as soon as the work is completed. Thank you for your understanding! \n\nThe Hoshi Team"
+      "on": true,
+      "fr": "📢Avis à notre clientèle📢\n\nHoraires des fêtes\n\nNous serons fermés le jour de noël(le 25 décembre) et le jour de l’An(1er janvier). Nous reprendrons nos activités selon notre horaire habitual le lendemain. Merci de votre fidélité et nous vous souhaitons de très joyeuses Fêtes et use bonne année!\n\nL’équipe Hoshi",
+      "en": "📢Notice to our customers📢\n\nHoliday Hours Notice\n\nWe will be closed on Christmas Day(December 25th) and New Year’s Day(January 1st). We will reopen for regular business hours the following day. Thank you for your continued support, and we wish you a wonderful holiday season and a Happy New Year!\n\nThe Hoshi Team"
     },
     "hours": [
       {
