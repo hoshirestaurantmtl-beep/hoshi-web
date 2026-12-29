@@ -902,7 +902,8 @@ const MENU_DATA = {
               "staffNote": {
                 "fr": "5 pièces : 2 crevettes, citrouille, lotus, chikuwa, kakiage. Riz → udon (soupe simple) : +3 $. OK pour emporter.",
                 "en": "5 pieces: 2 shrimp, pumpkin, lotus, chikuwa, kakiage. Rice → plain udon soup: +$3. Takeout OK."
-              }
+              },
+              "soldout": true
             },
             {
               "id": "t2",
@@ -951,7 +952,8 @@ const MENU_DATA = {
               "staffNote": {
                 "fr": "Traces possibles de poisson et d’œuf (huile partagée).",
                 "en": "May contain fish and egg (shared oil)."
-              }
+              },
+              "soldout": true
             },
             {
               "id": "t5",
@@ -974,7 +976,8 @@ const MENU_DATA = {
               "staffNote": {
                 "fr": "Traces possibles de fruits de mer (huile partagée).",
                 "en": "May contain shellfish (shared oil)."
-              }
+              },
+              "soldout": true
             },
             {
               "id": "t6",
@@ -1150,7 +1153,8 @@ const MENU_DATA = {
               "staffNote": {
                 "fr": "Sur place seulement. Contient des anchois (Worcestershire).",
                 "en": "Dine-in only. Contains anchovies (Worcestershire)."
-              }
+              },
+              "soldout": true
             },
             {
               "id": "h2",
@@ -1175,7 +1179,8 @@ const MENU_DATA = {
                 "eggs",
                 "dairy",
                 "soy"
-              ]
+              ],
+              "soldout": true
             },
             {
               "id": "h3",
@@ -1200,7 +1205,8 @@ const MENU_DATA = {
                 "eggs",
                 "dairy",
                 "soy"
-              ]
+              ],
+              "soldout": true
             }
           ]
         },
